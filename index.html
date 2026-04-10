@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pl">
 <head>
@@ -30,11 +31,14 @@
             align-items: center;
             min-height: 100vh;
             padding: 20px;
+            width: 100vw;
+    overflow-x: hidden;
         }
 
         .container {
             width: 100%;
-            max-width: 850px;
+            max-width: 100%;
+            box-sizing: border-box;
             background: var(--card-bg);
             border: 1px solid rgba(255,255,255,0.05);
             border-radius: 32px;
@@ -87,6 +91,12 @@
             font-size: 14px;
             outline: none;
             font-family: inherit;
+            max-width: 100%;
+    display: block;
+    appearance: none; /* Usuwa domyślne style systemowe */
+    -webkit-appearance: none;
+    text-overflow: ellipsis; /* Dodaje wielokropek przy b. długim tekście */
+    white-space: nowrap;
         }
 
         input:focus, select:focus {
